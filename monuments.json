@@ -1,0 +1,12 @@
+[
+  {
+    "id": "spawn_monument",
+    "name": "Spawn Monument",
+    "x": 0,
+    "y": 68,
+    "z": 0,
+    "dimension": "minecraft:overworld",
+    "colorHex": "#FFB300",
+    "icon": "star"
+  }
+]
